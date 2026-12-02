@@ -1,0 +1,9 @@
+venv/
+.venv/
+env
+
+# cache de Python #
+__paycache__/
+*.pyc
+*.py0
+*.pydgit 
